@@ -10,8 +10,8 @@ Built for creators who publish Shorts daily or near-daily and are tired of
 "post and pray."
 
 **This repository is the free Lite edition** — the hook system and the scorer
-tool. The rest of the operating loop is the Full edition — available on Lemon
-Squeezy.
+tool. The rest of the operating loop is the Full edition — available on Gumroad:
+https://thektsolution.gumroad.com/l/youtube-agent-skill-full-edition
 
 ## What Lite includes
 
@@ -71,7 +71,8 @@ labeled a signal, not a promise).
 - **Full:** everything in Lite, plus the retention teardown loop and parser,
   competitor teardown system, beat/screen script format, weekly planning,
   comment system, title/thumbnail pairing, and audits. Full edition —
-  available on Lemon Squeezy.
+  available on Gumroad:
+  https://thektsolution.gumroad.com/l/youtube-agent-skill-full-edition
 
 ## Honesty note
 
